@@ -1,0 +1,100 @@
+{
+  "country": "RS",
+  "events": [
+    {
+      "id": "balccon",
+      "name": "BalCCon",
+      "organizer": "BalCCon / LUGoNS",
+      "url": "https://balccon.org/",
+      "years": {
+        "2020": {
+          "archived": true,
+          "category_counts": {
+            "uncategorized": 5
+          },
+          "challenge_count": 5,
+          "date_end": "2020-09-27",
+          "date_start": "2020-09-25",
+          "name": "BalCCon 2020",
+          "participant_count": 34,
+          "refs": [
+            {
+              "title": "CTFtime event 1100",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1100/"
+            },
+            {
+              "title": "Archive directory",
+              "type": "third_party_archive",
+              "url": "https://github.com/sajjadium/ctf-archives/tree/main/ctfs/BalCCon/2020"
+            }
+          ],
+          "rounds": [
+            {
+              "challenge_count": 5,
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/balccon/2020",
+          "status": "completed"
+        },
+        "2021": {
+          "archived": false,
+          "date_end": "2021-10-23",
+          "date_start": "2021-10-22",
+          "name": "BalCCon 2021",
+          "refs": [
+            {
+              "title": "CTFtime event 1484 (BalCCon2k21 Ad Hoc)",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/1484/"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/balccon/2021",
+          "status": "completed"
+        },
+        "2023": {
+          "archived": false,
+          "date_end": "2023-09-09",
+          "date_start": "2023-09-09",
+          "name": "BalCCon 2023",
+          "refs": [
+            {
+              "title": "BalCCon2k23 CTF page",
+              "type": "official_website",
+              "url": "https://2k23.balccon.org/index.php?title=CTF"
+            },
+            {
+              "title": "CTFtime event 2097 (BalCCon2k23)",
+              "type": "third_party_archive",
+              "url": "https://ctftime.org/event/2097/"
+            }
+          ],
+          "rounds": [
+            {
+              "delivery": "online",
+              "id": "main",
+              "name": "Main",
+              "type": "other"
+            }
+          ],
+          "slug": "competitions/balccon/2023",
+          "status": "completed"
+        }
+      }
+    }
+  ],
+  "id": "rs",
+  "name": "Serbia"
+}

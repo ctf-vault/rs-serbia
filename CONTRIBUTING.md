@@ -1,6 +1,6 @@
 # Contributing
 
-Thank you for helping preserve {{COUNTRY_ADJECTIVE}} CTF history.
+Thank you for helping preserve Serbian CTF history.
 
 ## Before contributing
 
@@ -13,7 +13,7 @@ Thank you for helping preserve {{COUNTRY_ADJECTIVE}} CTF history.
 
 ## Adding a competition
 
-1. Confirm that the competition is in scope: the organizer must be {{COUNTRY_ADJECTIVE}}.
+1. Confirm that the competition is in scope: the organizer must be Serbian.
 2. Create `competitions/<competition-id>/competition.yaml`.
 3. Add one directory per known edition, using the four-digit year as the directory name.
 4. Add `edition.yaml` and the appropriate round/division structure.

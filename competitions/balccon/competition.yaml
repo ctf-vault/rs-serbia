@@ -1,0 +1,55 @@
+schema_version: '1.0'
+id: balccon
+name: BalCCon
+country: RS
+organizer:
+  name: BalCCon / LUGoNS
+  website: https://balccon.org/
+website: https://balccon.org/
+description: BalCCon (Balkan Computer Congress) is an annual conference in Novi Sad, Serbia organized by LUGoNS. The conference has hosted CTF competitions in varying formats across multiple editions (including 2k20 online jeopardy CTF, 2k21 Ad Hoc, and 2k23 attack-defense). The archive contains 3 edition(s), from 2020 to 2023.
+metadata:
+  established_year: 2013
+  recurring: true
+  formats:
+  - jeopardy
+  - attack-defense
+status: active
+verification: verified
+references:
+- title: BalCCon conference site
+  url: https://balccon.org/
+  type: official_website
+  accessed: '2026-12-14'
+- title: BalCCon2k20 CTF site
+  url: https://2k20.balccon.org/
+  type: official_website
+  accessed: '2026-12-14'
+- title: BalCCon2k25 CTF page
+  url: https://2k25.balccon.org/ctf/
+  type: official_website
+  accessed: '2026-12-14'
+- title: CTFtime competition page (BalCCon CTF)
+  url: https://ctftime.org/ctf/497/
+  type: third_party_archive
+  accessed: '2026-12-14'
+- title: CTFtime competition page (BalCCon)
+  url: https://ctftime.org/ctf/690/
+  type: third_party_archive
+  accessed: '2026-12-14'
+- title: CTFtime event 1100 (BalCCon2k20 CTF)
+  url: https://ctftime.org/event/1100/
+  type: third_party_archive
+  accessed: '2026-12-14'
+- title: CTFtime event 1484 (BalCCon2k21 Ad Hoc)
+  url: https://ctftime.org/event/1484/
+  type: third_party_archive
+  accessed: '2026-12-14'
+- title: CTFtime event 2097 (BalCCon2k23)
+  url: https://ctftime.org/event/2097/
+  type: third_party_archive
+  accessed: '2026-12-14'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/BalCCon
+  type: third_party_archive
+  accessed: '2026-12-14'
+notes: BalCCon is a long-running Balkan Computer Congress in Novi Sad, Serbia (organized by LUGoNS). CTF formats vary by year (jeopardy, attack-defense, on-site smart-home challenges). CTFtime lists the series under two competition entries (497 and 690); both are linked. The 2020 edition in this archive was an online jeopardy CTF held after the conference was cancelled due to COVID-19.

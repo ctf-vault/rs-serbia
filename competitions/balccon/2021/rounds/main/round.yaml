@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: main
+competition_id: balccon
+edition_year: 2021
+division_id: null
+name: Main
+original_name: BalCCon2k21 Ad Hoc
+sequence: 1
+type: other
+delivery: online
+description: null
+dates:
+  start: '2021-10-22'
+  end: '2021-10-23'
+statistics:
+  challenge_count: null
+  participant_count: null
+references:
+- title: CTFtime event 1484 (BalCCon2k21 Ad Hoc)
+  url: https://ctftime.org/event/1484/
+  type: third_party_archive
+  accessed: '2026-12-15'
+verification: needs_scope_review
+notes: Single-stage online jeopardy CTF. CTFtime page description lists an end of 2021-10-24 18:00 UTC while the event header lists 2021-10-23 18:00 UTC; needs confirmation.

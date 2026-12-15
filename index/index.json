@@ -1,0 +1,93 @@
+{
+  "competitions": [
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "BalCCon 2020",
+          "path": "competitions/balccon/2020",
+          "rounds": [
+            {
+              "challenges": [
+                {
+                  "category": "uncategorized",
+                  "id": "balccon-2020-main-uncategorized-001",
+                  "name": "heapmailer",
+                  "path": "competitions/balccon/2020/rounds/main/uncategorized/001-heapmailer",
+                  "slug": "001-heapmailer"
+                },
+                {
+                  "category": "uncategorized",
+                  "id": "balccon-2020-main-uncategorized-002",
+                  "name": "iotgrill",
+                  "path": "competitions/balccon/2020/rounds/main/uncategorized/002-iotgrill",
+                  "slug": "002-iotgrill"
+                },
+                {
+                  "category": "uncategorized",
+                  "id": "balccon-2020-main-uncategorized-003",
+                  "name": "mindgames_1336",
+                  "path": "competitions/balccon/2020/rounds/main/uncategorized/003-mindgames-1336",
+                  "slug": "003-mindgames-1336"
+                },
+                {
+                  "category": "uncategorized",
+                  "id": "balccon-2020-main-uncategorized-004",
+                  "name": "mindgames_1337",
+                  "path": "competitions/balccon/2020/rounds/main/uncategorized/004-mindgames-1337",
+                  "slug": "004-mindgames-1337"
+                },
+                {
+                  "category": "uncategorized",
+                  "id": "balccon-2020-main-uncategorized-005",
+                  "name": "mindgames_1338",
+                  "path": "competitions/balccon/2020/rounds/main/uncategorized/005-mindgames-1338",
+                  "slug": "005-mindgames-1338"
+                }
+              ],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/balccon/2020/rounds/main"
+            }
+          ],
+          "year": 2020
+        },
+        {
+          "divisions": [],
+          "name": "BalCCon 2021",
+          "path": "competitions/balccon/2021",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/balccon/2021/rounds/main"
+            }
+          ],
+          "year": 2021
+        },
+        {
+          "divisions": [],
+          "name": "BalCCon 2023",
+          "path": "competitions/balccon/2023",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/balccon/2023/rounds/main"
+            }
+          ],
+          "year": 2023
+        }
+      ],
+      "id": "balccon",
+      "name": "BalCCon",
+      "path": "competitions/balccon"
+    }
+  ],
+  "schema_version": "1.0"
+}

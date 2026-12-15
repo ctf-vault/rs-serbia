@@ -13,7 +13,7 @@ It is not a list of fully verified competitions. `candidates.yaml` is validated 
 5. Record official websites and organizer references when available.
 6. Record challenge repositories separately from writeup repositories.
 7. Verify challenge authorship and redistribution rights before importing any challenge files.
-8. Promote the candidate to `competitions/` when its identity and {{COUNTRY_ADJECTIVE}}-organizer scope are sufficiently established.
+8. Promote the candidate to `competitions/` when its identity and Serbian-organizer scope are sufficiently established.
 
 ## Evidence Quality
 

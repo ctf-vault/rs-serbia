@@ -1,0 +1,23 @@
+schema_version: '1.0'
+id: balccon-2021
+competition_id: balccon
+year: 2021
+name: BalCCon 2021
+status: completed
+verification: needs_scope_review
+dates:
+  start: '2021-10-22'
+  end: '2021-10-23'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: CTFtime event 1484 (BalCCon2k21 Ad Hoc)
+  url: https://ctftime.org/event/1484/
+  type: third_party_archive
+  accessed: '2026-12-15'
+challenge_materials_imported: false
+notes: >-
+  CTFtime lists this as "BalCCon2k21 Ad Hoc" (online jeopardy, 2021-10-22 18:00 UTC to 2021-10-23 18:00 UTC).
+  The CTFtime event page body also states an end of 2021-10-24 18:00 UTC; the end date is recorded as 2021-10-23 per the event header.
+  No public challenge archive or scoreboard data was confirmed during this metadata addition.

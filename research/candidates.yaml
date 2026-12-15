@@ -1,2 +1,46 @@
-schema_version: "1.0"
-candidates: []
+schema_version: '1.0'
+candidates:
+- name: BalCCon 2022 CTF (2k22)
+  possible_id: balccon-2022
+  status: needs_scope_review
+  reason: BalCCon2k22 conference site exists, but no confirmed CTF event page/archive/CTFtime
+    event was found during 2026-12-15 review. Needs confirmation of whether a CTF
+    was held and its dates/format/materials.
+  next_steps:
+  - Confirm whether BalCCon2k22 included a CTF and identify official event/scoreboard/archive
+    URLs.
+  - Check CTFtime and organizer channels for a 2022 BalCCon CTF event record.
+  references:
+  - title: BalCCon2k22 site
+    url: https://2k22.balccon.org/
+    type: official_website
+    accessed: '2026-12-15'
+- name: BalCCon 2024 CTF (2k24)
+  possible_id: balccon-2024
+  status: needs_scope_review
+  reason: BalCCon2k24 conference site exists, but the linked CTF page was not found
+    (404) during 2026-12-15 review. Needs confirmation of whether a CTF was held and
+    its details.
+  next_steps:
+  - Confirm whether BalCCon2k24 included a CTF and locate official/archival evidence.
+  - Check CTFtime and organizer channels for a 2024 BalCCon CTF event record.
+  references:
+  - title: BalCCon2k24 site
+    url: https://2k24.balccon.org/
+    type: official_website
+    accessed: '2026-12-15'
+- name: BalCCon 2025 CTF (2k25)
+  possible_id: balccon-2025
+  status: needs_scope_review
+  reason: BalCCon2k25 official site has a CTF page describing a smart-house CTF, but
+    event dates/format/outcome and archival challenge materials were not confirmed
+    during 2026-12-15 review.
+  next_steps:
+  - Confirm BalCCon2k25 CTF dates, format, delivery, and whether it was completed.
+  - Locate scoreboard/archive/writeups or challenge materials before creating an edition
+    record.
+  references:
+  - title: BalCCon2k25 CTF page
+    url: https://2k25.balccon.org/ctf/
+    type: official_website
+    accessed: '2026-12-15'

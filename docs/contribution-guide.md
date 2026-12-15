@@ -1,6 +1,6 @@
 # Contribution guide
 
-1. Check that the competition is organized by {{COUNTRY_ADJECTIVE}} entities.
+1. Check that the competition is organized by Serbian entities.
 2. Search the existing archive for duplicate competition, edition, or challenge records.
 3. Establish the source and redistribution status before copying challenge materials.
 4. Create metadata from the templates. Set `verification` from the evidence (`unverified`, `needs_scope_review`, `corroborated`, or `verified`). Keep lifecycle `status` separate from `verification`.

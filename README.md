@@ -1,6 +1,6 @@
-# {{COUNTRY}} CTF Archive
+# Serbia CTF Archive
 
-A community-driven archive of Capture the Flag (CTF) competitions organized by {{COUNTRY_ADJECTIVE}} entities.
+A community-driven archive of Capture the Flag (CTF) competitions organized by Serbian entities.
 
 ## Overview
 
@@ -10,7 +10,7 @@ The project collects challenge materials from publicly available sources and aut
 
 ## Scope
 
-This repository focuses on competitions organized by {{COUNTRY_ADJECTIVE}} entities, regardless of whether an event was held online or in person, or inside or outside {{COUNTRY}}.
+This repository focuses on competitions organized by Serbian entities, regardless of whether an event was held online or in person, or inside or outside Serbia.
 
 It includes:
 
@@ -20,7 +20,7 @@ It includes:
 - Historical and contemporary competition editions
 - Qualification, final, and other competition rounds
 
-An international competition hosted in {{COUNTRY}} is not automatically in scope if it was not organized by {{COUNTRY_ADJECTIVE}} entities.
+An international competition hosted in Serbia is not automatically in scope if it was not organized by Serbian entities.
 
 ## Repository Structure
 

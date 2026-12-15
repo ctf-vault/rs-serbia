@@ -1,4 +1,4 @@
-# AGENTS.md — {{COUNTRY_ADJECTIVE}} CTF Archive
+# AGENTS.md — Serbian CTF Archive
 
 Instructions for AI coding agents and automated assistants working in this repository, especially when migrating one or more existing CTF repositories into this archive.
 
@@ -271,13 +271,13 @@ Generated indexes live in `index/` and are described in `index/README.md`. Do no
 
 #### A. Competition Scope
 
-This archive focuses on competitions organized by {{COUNTRY_ADJECTIVE}} organizations or communities.
+This archive focuses on competitions organized by Serbian organizations or communities.
 
 Do not include an event solely because:
 
-- it was held in {{COUNTRY}};
-- {{COUNTRY_ADJECTIVE}} teams participated;
-- {{COUNTRY_ADJECTIVE}} participants wrote a solution;
+- it was held in Serbia;
+- Serbian teams participated;
+- Serbian participants wrote a solution;
 - a third-party repository contains its writeups.
 
 Verify the organizing entity and event identity.
@@ -290,7 +290,7 @@ Promote a candidate to `competitions/` only after checking
 
 1. Exact event identity.
 2. Organizer identity.
-3. {{COUNTRY_ADJECTIVE}}-organizer scope.
+3. Serbian-organizer scope.
 4. Whether the event included a CTF.
 5. Edition-specific evidence.
 

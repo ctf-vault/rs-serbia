@@ -3,7 +3,7 @@ name: Sync feed to tracker
 on:
   push:
     branches:
-      - "{{BRANCH}}"
+      - "main"
     paths:
       - "index/feed.json"
   workflow_dispatch:
@@ -33,16 +33,16 @@ jobs:
         with:
           client-id: ${{ secrets.TRACKER_APP_ID }}
           private-key: ${{ secrets.TRACKER_APP_PEM }}
-          owner: "{{TRACKER_OWNER}}"
-          repositories: "{{TRACKER_REPOSITORY}}"
+          owner: "hunterground"
+          repositories: "ctf-archive-tracker"
           permission-contents: write
 
       - name: Push feed to tracker repo
         env:
           GH_TOKEN: ${{ steps.app-token.outputs.token }}
-          TRACKER_REPO: "{{TRACKER_REPO}}"
-          TRACKER_BRANCH: "{{TRACKER_BRANCH}}"
-          COUNTRY_CODE: "{{COUNTRY_CODE}}"
+          TRACKER_REPO: "hunterground/ctf-archive-tracker"
+          TRACKER_BRANCH: "main"
+          COUNTRY_CODE: "RS"
         run: |
           set -euo pipefail
           # sources/<id>.json uses the lowercase code. Feed country stays uppercase.

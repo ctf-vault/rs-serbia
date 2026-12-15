@@ -2,7 +2,7 @@ schema_version: "1.0"
 
 id: example-competition
 name: Example CTF
-country: "{{COUNTRY_CODE}}"
+country: "RS"
 
 organizer:
   name: null

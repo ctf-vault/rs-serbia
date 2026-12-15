@@ -36,9 +36,9 @@ YEAR_MIN, YEAR_MAX = 1900, 2100
 
 # Feed id and sources/<id>.json use the lowercase ISO code. competition.yaml
 # country and feed country stay the uppercase code, which the tracker uses for flags.
-SOURCE_ID      = "{{COUNTRY_CODE}}".lower()
-SOURCE_NAME    = "{{COUNTRY}}"
-SOURCE_COUNTRY = "{{COUNTRY_CODE}}"
+SOURCE_ID      = "RS".lower()
+SOURCE_NAME    = "Serbia"
+SOURCE_COUNTRY = "RS"
 
 
 def load_yaml(path: Path) -> dict | None:

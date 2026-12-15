@@ -1,7 +1,7 @@
 {
-    "project": "{{COUNTRY_ADJECTIVE}} CTF Archive",
-    "short_name": "{{SHORT_NAME}}",
-    "country_code": "{{COUNTRY_CODE}}",
+    "project": "Serbian CTF Archive",
+    "short_name": "rs-serbia",
+    "country_code": "RS",
     "contents": [
         ".github/workflows/sync-tracker.yml",
         ".githooks/pre-commit",
